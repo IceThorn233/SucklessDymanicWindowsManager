@@ -39,6 +39,7 @@
 #ifdef XINERAMA
 #include <X11/extensions/Xinerama.h>
 #endif /* XINERAMA */
+#include <X11/XF86keysym.h>
 #include <X11/Xft/Xft.h>
 
 #include "drw.h"
@@ -1653,7 +1654,7 @@ spawn(const Arg *arg)
 	struct sigaction sa;
 	pid_t pid;
 
-	if (arg->v == dmenucmd)
+	if (arg->v == rgszLaunchApplaction)
 		snprintf(dmenumon, sizeof(dmenumon), "%d", selmon->num);
 
 	if ((pid = fork()) == -1) {

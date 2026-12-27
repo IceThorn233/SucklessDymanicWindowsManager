@@ -1,0 +1,16 @@
+Checks: >
+  -*,
+  clang-analyzer-*,
+  # bugprone-*,
+  performance-*,
+  performance-*
+  misc-*,
+  cert-*,
+  -bugprone-assignment-in-if-condition,
+  -clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,
+  -cppcoreguidelines-pro-bounds-avoid-unchecked-container-access, 
+  clang-analyzer-core.NullDereference
+
+# ExtraArgs: 
+#  - '-std=c++23'
+#  - '-stdlib=libc++'
