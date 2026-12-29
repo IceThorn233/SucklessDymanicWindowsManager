@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=dwm
+Comment=Suckless dymanic window manager
+Exec=dwm
+TryExec=dwm
+Type=XSession
+X-LightDM-DesktopName=dwm
+DesktopNames=dwm
+Keywords=tiling;wm;windowmanager;window;manager;

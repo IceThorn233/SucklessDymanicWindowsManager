@@ -31,3 +31,4 @@ endif()
 
 install(TARGETS dwm)
 install(FILES dwm.1 DESTINATION "share/man")
+install(FILES dwm.desktop DESTINATION "share/xsessions")
