@@ -10,6 +10,8 @@
 #define MacroCreateLayout(Symbol, Arrange) {(Symbol), #Arrange, (Arrange)}
 /* appearance */
 static const unsigned int borderpx = 4; /* border pixel of windows */
+static const unsigned int tabModKey = 0x40;
+static const unsigned int tabCycleKey = 0x17;
 static const unsigned int snap = 32; /* snap pixel */
 static const int showbar = 1; /* 0 means no bar */
 static const int topbar = 1; /* 0 means bottom bar */
@@ -122,6 +124,8 @@ static const Key keys[] = {
     {Mod4M | AltM, XK_l, focusmon, {.i = +1}},
     {Mod4M | ShifM, XK_h, movestack, {.i = -1}},
     {Mod4M | ShifM, XK_l, movestack, {.i = +1}},
+    {Mod4M, XK_Tab, focusnext, {0}},
+    /* {Mod4M, XK_o, winview, {0}}, */
     {WasM, XK_h, tagmon, {.i = -1}},
     {WasM, XK_l, tagmon, {.i = +1}},
     {Mod4M, XK_Tab, view, {0}},

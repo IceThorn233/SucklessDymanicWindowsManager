@@ -31,5 +31,5 @@ if(NOT EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/config.h")
 endif()
 
 install(TARGETS dwm)
-install(FILES dwm.1 DESTINATION "share/man")
+install(FILES dwm.1 DESTINATION "share/man/man1")
 install(FILES dwm.desktop DESTINATION "share/xsessions")
