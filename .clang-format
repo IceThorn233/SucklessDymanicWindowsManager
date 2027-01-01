@@ -4,10 +4,25 @@ Language: Cpp
 BasedOnStyle: Microsoft
 
 IndentWidth: 4
+IndentWrappedFunctionNames: true
+RequiresExpressionIndentation: OuterScope
+BracedInitializerIndentWidth: 4
+ConstructorInitializerIndentWidth: 4
+ContinuationIndentWidth: 4
+IndentCaseBlocks: true
+IndentCaseLabels: false
+AlwaysBreakAfterReturnType: None
+
+IndentAccessModifiers: false
+IndentExportBlock: true
+IndentExternBlock: AfterExternBlock
+IndentPPDirectives: None
+IndentRequiresClause: true
+
 ColumnLimit: 100
-AlignAfterOpenBracket: DontAlign
+AlignAfterOpenBracket: false
 AlignOperands: DontAlign
-AlignArrayOfStructures: Left
+AlignArrayOfStructures: None 
 AlignEscapedNewlines: DontAlign
 AlignConsecutiveMacros: None
 AlignConsecutiveAssignments: None
@@ -36,42 +51,33 @@ BreakAfterOpenBracketBracedList: true
 BreakAfterOpenBracketIf: true
 BreakAfterOpenBracketLoop: true
 BreakAfterOpenBracketSwitch: true
-BreakBeforeCloseBracketBracedList: false
+BreakArrays: true
+BreakBeforeCloseBracketBracedList: true
 BreakBeforeCloseBracketFunction: true
 BreakBeforeCloseBracketIf: true
 BreakBeforeCloseBracketLoop: true
 BreakBeforeCloseBracketSwitch: true
 BreakFunctionDefinitionParameters: true
 BreakBeforeTernaryOperators: true
-BracedInitializerIndentWidth: 4
 BreakBeforeBinaryOperators: None
 
 
 PackConstructorInitializers: CurrentLine
-ConstructorInitializerIndentWidth: 4
-ContinuationIndentWidth: 4
 
 BreakAfterReturnType: None
 UseTab: Never
-IndentWrappedFunctionNames: true
-RequiresExpressionIndentation: OuterScope
-IndentCaseBlocks: true
-IndentCaseLabels: false
-AlwaysBreakAfterReturnType: None
 AlwaysBreakAfterDefinitionReturnType: None
 SpaceBeforeParens: Never
 
 RequiresClausePosition: OwnLine
 
+AlignConsecutiveTableGenCondOperatorColons: None
 AccessModifierOffset: -4
 
 SortIncludes: 
   Enabled: false
 PackParameters:
   BinPack: OnePerLine
-BinPackArguments: true
-BinPackParameters: AlwaysOnePerLine
-BinPackLongBracedList: true
 BitFieldColonSpacing: None
 BreakBeforeBraces: Custom
 InsertBraces: true
@@ -80,7 +86,7 @@ ConstructorInitializerAllOnOneLineOrOnePerLine: true
 
 # BreakAfterAttributes: Always
 BreakAfterAttributes: Always
-BreakBeforeReturnType: All
+BreakBeforeReturnType: None
 StatementMacros:
   - __capability
   - __output
@@ -122,4 +128,5 @@ BraceWrapping:
 ---
 Language: Json
 IndentWidth: 4
+
 

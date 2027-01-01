@@ -1,0 +1,11 @@
+{
+
+    "configurations": [
+        {
+            "type": "lldb",
+            "name": "AttechToDwm",
+            "request": "attach",
+            "pid": 888257
+        }
+    ]
+}

@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.20)
 project(SucklessDynamicWindowManager VERSION 6.8)
 
-find_package(X11 REQUIRED COMPONENTS Xft Xinerama)
+find_package(X11 REQUIRED COMPONENTS Xft Xinerama Xcursor)
 
 set(CMAKE_C_STANDARD 11)
 add_executable(dwm)
@@ -16,7 +16,8 @@ if(CMAKE_VERSION VERSION_GREATER_EQUAL 4.1)
 endif()
 
 target_link_libraries(
-    dwm PRIVATE X11::X11 X11::Xft X11::Xinerama PkgConfig::Freetype2)
+    dwm PRIVATE X11::X11 X11::Xft X11::Xinerama X11::Xcursor
+                PkgConfig::Freetype2)
 target_compile_definitions(
     dwm PRIVATE "VERSION=\"${PROJECT_VERSION}\"" _DEFAULT_SOURCE _BSD_SOURCE
                 _XOPEN_SOURCE=700L XINERAMA)
